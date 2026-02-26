@@ -1,0 +1,20 @@
+# Environment
+.env
+venv/
+env/
+__pycache__/
+*.pyc
+
+#captions
+captions/
+
+# Output files
+output/
+*.mp3
+temp_audio/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
